@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page introuvable | HybridTV</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f3f8c">
+<script>
+// Une adresse courte (/hybridtv/videos, /hybridtv/demo...) mène directement à la bonne partie de la page.
+(function () {
+  var parties = { chambre: 'chambre', touches: 'touches', menage: 'touches', hotel: 'hotel', couleurs: 'couleurs', communs: 'communs', video: 'videos', videos: 'videos', film: 'v-film', installation: 'installation', materiel: 'materiel', demo: 'demo', demonstration: 'demo', contact: 'demo', index: '', accueil: '' };
+  var mot = location.pathname.replace(/\/+$/, '').split('/').pop().toLowerCase().replace(/\.(html?|php)$/, '');
+  if (Object.prototype.hasOwnProperty.call(parties, mot)) location.replace('https://danielle237.github.io/hybridtv/' + (parties[mot] ? '#' + parties[mot] : ''));
+})();
+</script>
+<meta http-equiv="refresh" content="8;url=https://danielle237.github.io/hybridtv/">
+<link rel="icon" href="https://danielle237.github.io/hybridtv/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://danielle237.github.io/hybridtv/css/site.css">
+<style>
+body{min-height:100vh;display:grid;place-items:center;background:#1b3069;color:#fff;padding:24px;text-align:center}
+main>img{background:#fff;border-radius:14px;padding:12px}
+main p{margin:18px auto 0;max-width:30em}
+main .bouton{margin-top:10px}
+:focus-visible{outline-color:#fff}
+</style>
+</head>
+<body>
+<main>
+  <img src="https://danielle237.github.io/hybridtv/img/logo.svg" width="85" height="80" alt="HybridTV">
+  <h1>Cette page n’existe pas</h1>
+  <p>L’adresse est incomplète ou a changé. Vous allez être conduit vers l’accueil du site dans quelques secondes.</p>
+  <p><a class="bouton clair" href="https://danielle237.github.io/hybridtv/">Aller à l’accueil de HybridTV</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danielle237.github.io/hybridtv/sitemap.xml

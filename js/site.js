@@ -48,5 +48,53 @@
     });
   });
 
-  tous('.langues[hidden],.teintes[hidden]').forEach(function (e) { e.hidden = false; });
+  // Menu sur petit écran.
+  var menu = document.querySelector('.menu'), nav = document.getElementById('menu');
+  var ouvrir = function (oui) { nav.classList.toggle('ouvert', oui); menu.setAttribute('aria-expanded', oui ? 'true' : 'false'); };
+  menu.addEventListener('click', function () { ouvrir(menu.getAttribute('aria-expanded') !== 'true'); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) ouvrir(false); });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.haut')) ouvrir(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { ouvrir(false); menu.focus(); }
+  });
+
+  // Vidéos : affiche et bouton de lecture ; le fichier n'est chargé qu'à la demande, une seule vidéo joue à la fois.
+  var videos = tous('.film video');
+  var lire = function (v) {
+    var b = v.parentNode.querySelector('.lire');
+    if (b) b.hidden = true;
+    v.controls = true;
+    v.focus({ preventScroll: true });
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  };
+  videos.forEach(function (v) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'lire';
+    b.setAttribute('aria-label', 'Lire la vidéo : ' + v.getAttribute('aria-label'));
+    b.addEventListener('click', function () { lire(v); });
+    v.controls = false;
+    v.parentNode.appendChild(b);
+    v.addEventListener('play', function () { videos.forEach(function (x) { if (x !== v) x.pause(); }); });
+  });
+  // Les liens « Voir en vidéo » mènent à la vidéo et la lancent.
+  tous('a[href^="#v-"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var v = document.querySelector(a.getAttribute('href') + ' video');
+      if (v) lire(v);
+    });
+  });
+
+  // Apparition douce des blocs au défilement.
+  if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    var guetteur = new IntersectionObserver(function (l) {
+      l.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('vu'); x.target.classList.remove('attend'); guetteur.unobserve(x.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    tous('.rang,.circuit,.metiers,.vues figure,.appareils,.communs > *,.schema,.etapes li').forEach(function (e) {
+      if (e.getBoundingClientRect().top > window.innerHeight) { e.classList.add('attend'); guetteur.observe(e); }
+    });
+  }
+
+  tous('.langues[hidden],.teintes[hidden],.menu[hidden]').forEach(function (e) { e.hidden = false; });
 })();
