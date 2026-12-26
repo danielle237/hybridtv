@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HybridTV, la télévision d’hôtel reliée à vos services</title>
+<meta name="description" content="HybridTV réunit sur le téléviseur de la chambre les chaînes, les films, la musique et les services de l’hôtel. L’hôtel gère tout depuis un navigateur ou un téléphone. Édité par W2D CONSULTING.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="HybridTV, la télévision d’hôtel reliée à vos services">
+<meta property="og:description" content="Chaînes, films, musique, ménage, room service et messages de la réception sur le téléviseur de la chambre.">
+<meta name="theme-color" content="#1f3f8c">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-radio" viewBox="0 0 24 24"><path d="M5 9 17 4"/><rect x="3" y="9" width="18" height="11" rx="2"/><circle cx="8.5" cy="14.5" r="2.5"/><path d="M14 13h4M14 16h4"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="m8 3 4 4 4-4M9 22h6"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="11" rx="1"/><path d="m3 9 1-5 17 1v4M8 4.5 7 9M14 5l-1 4"/></symbol>
+  <symbol id="i-serie" viewBox="0 0 24 24"><rect x="7" y="3" width="14" height="13" rx="1"/><path d="M3 7v13h14M12.5 7v5l4-2.5z"/></symbol>
+  <symbol id="i-cloche" viewBox="0 0 24 24"><path d="M4 17a8 8 0 0 1 16 0zM2 20h20M12 9V6M10 6h4"/></symbol>
+  <symbol id="i-menage" viewBox="0 0 24 24"><path d="M12 3v8M7 11h10v4H7zM6 15h12l1 6H5zM10 18v3M14 18v3"/></symbol>
+  <symbol id="i-liste" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></symbol>
+  <symbol id="i-cle" viewBox="0 0 24 24"><path d="M20 6.5 16.5 10 14 7.5 17.5 4A5 5 0 0 0 11 10L4 17l3 3 7-7a5 5 0 0 0 6-6.5z"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><circle cx="7" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path d="M10 18V6l10-2v12"/></symbol>
+  <symbol id="i-pub" viewBox="0 0 24 24"><path d="M4 10v5h4l9 5V5l-9 5zM20 10v5"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11M10 20v-5h4v5M9 11h.01M15 11h.01"/></symbol>
+</svg>
+
+<header class="haut">
+  <a class="marque" href="#contenu"><img src="img/logo.svg" width="45" height="42" alt=""><span>HybridTV</span></a>
+  <nav aria-label="Navigation principale">
+    <a href="#chambre">En chambre</a>
+    <a href="#hotel">Côté hôtel</a>
+    <a href="#videos">Vidéos</a>
+    <a href="#installation">Installation</a>
+    <a class="bouton" href="#demo">Demander une démo</a>
+  </nav>
+</header>
+
+<main id="contenu">
+
+<section class="scene">
+  <div class="mur">
+    <div class="accroche">
+      <h1>La télévision de vos chambres, reliée aux services de l’hôtel</h1>
+      <p>HybridTV est une application pour téléviseurs et boîtiers Android TV. Vos clients y trouvent les chaînes, les films et la musique de l’hôtel, demandent le ménage et passent commande. Vos équipes suivent le tout depuis un navigateur ou un téléphone.</p>
+      <p class="actions"><a class="bouton clair" href="#demo">Demander une démonstration</a> <a class="lien" href="#chambre">Voir ce que fait le client</a></p>
+    </div>
+
+    <div class="poste">
+      <div class="tv" id="tv" role="img" aria-label="Écran d’accueil d’une chambre : nom et logo de l’hôtel, message de bienvenue, heure, météo, taux de change, touches de service et modules Radio, TV, Films, Séries et Services.">
+        <div class="ecran" aria-hidden="true">
+          <div class="rond"><svg><use href="#i-logo"/></svg></div>
+          <b class="nom">VOTRE HÔTEL</b>
+          <div class="infos">
+            <div class="bienvenue"><b>Chambre 204</b><span data-t="bv">Bienvenue dans votre chambre</span></div>
+            <div class="case"><i data-t="dh">DATE &amp; HEURE</i><b>18:42</b><span>12/05</span></div>
+            <div class="case"><i data-t="me">MÉTÉO</i><b>24 °C</b></div>
+            <div class="case change"><i data-t="tc">TAUX DE CHANGE</i><b>1 € = 1,10 $</b></div>
+          </div>
+          <div class="genres"><b data-t="to">TOUTES</b><span>★ <span data-t="fa">Favoris</span></span></div>
+          <div class="touches">
+            <span><i class="f1">F1</i><span data-t="f1">Ne pas déranger</span></span>
+            <span><i class="f2">F2</i><span data-t="f2">Ménage chambre</span></span>
+            <span><i class="f3">F3</i><span data-t="f3">Annuler</span></span>
+            <span><i class="f4">F4</i><span data-t="f4">Chambre prête</span></span>
+          </div>
+          <div class="modules">
+            <div><svg><use href="#i-radio"/></svg><b data-t="ra">RADIO</b></div>
+            <div class="sel"><svg><use href="#i-tv"/></svg><b data-t="tv">TV</b></div>
+            <div><svg><use href="#i-film"/></svg><b data-t="fi">FILMS</b></div>
+            <div><svg><use href="#i-serie"/></svg><b data-t="se">SÉRIES</b></div>
+            <div><svg><use href="#i-cloche"/></svg><b data-t="sv">SERVICES</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="langues" role="group" aria-label="Changer la langue de l’écran d’exemple" hidden>
+        <button type="button" data-l="fr" aria-pressed="true">Français</button>
+        <button type="button" data-l="en" aria-pressed="false" lang="en">English</button>
+        <button type="button" data-l="it" aria-pressed="false" lang="it">Italiano</button>
+        <button type="button" data-l="de" aria-pressed="false" lang="de">Deutsch</button>
+        <button type="button" data-l="es" aria-pressed="false" lang="es">Español</button>
+        <button type="button" data-l="ru" aria-pressed="false" lang="ru">Русский</button>
+      </div>
+    </div>
+  </div>
+  <svg class="meuble" viewBox="0 0 1440 170" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <rect y="128" width="1440" height="42" fill="#16295e"/>
+    <path d="M560 128 600 140H1440V128z" fill="#0f1d47"/>
+    <rect x="560" y="52" width="880" height="80" fill="#a8663a"/>
+    <rect x="560" y="52" width="880" height="9" fill="#d08e5b"/>
+    <path d="M560 112H1440V132H560z" fill="#8a4f2a"/>
+    <path d="M853 61V132M1146 61V132" stroke="#7a4424" stroke-width="3"/>
+    <path d="M690 88h36M982 88h36M1275 88h36" stroke="#ffd9b8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M617 52V22" stroke="#ffd9b8" stroke-width="5"/><path d="M598 52h38" stroke="#ffd9b8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M592 24 603 0h28l11 24z" fill="#fff0dc"/>
+    <path d="M0 170V92q0-20 24-22 200-18 400 0 26 2 28 26l6 74z" fill="#f4f1ec"/>
+    <path d="M0 170v-52q220-22 455-2l3 54z" fill="#f0a07c"/>
+    <path d="M0 170v-22q230-18 457-2l1 24z" fill="#d97f5a"/>
+  </svg>
+</section>
+<p class="note-ecran">Les écrans de cette page sont redessinés d’après l’application, avec un hôtel et des données d’exemple.</p>
+
+<section class="bande" id="chambre">
+  <div class="large">
+    <h2>En chambre, tout se fait à la télécommande</h2>
+
+    <article class="rang">
+      <div class="texte">
+        <h3>Regarder et écouter</h3>
+        <p>Les chaînes reçues par le réseau et celles reçues par l’antenne ou le câble apparaissent dans la même liste, classées par genre. Le client garde ses favoris et zappe au numéro.</p>
+        <ul>
+          <li>Films et séries du catalogue de l’hôtel, avec reprise là où la lecture s’est arrêtée</li>
+          <li>Radios et musique, qui continuent pendant que le client parcourt l’accueil</li>
+          <li>Si une chaîne ne répond plus, l’écran propose de la signaler à l’hôtel</li>
+        </ul>
+      </div>
+      <div class="cadre chaines" role="img" aria-label="Exemple de liste de chaînes affichée pendant la télévision">
+        <div aria-hidden="true">
+          <svg class="paysage" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f9fd6"/><stop offset="1" stop-color="#ffd9b8"/></linearGradient></defs><rect width="640" height="360" fill="url(#ciel)"/><circle cx="470" cy="150" r="34" fill="#fff0dc"/><path d="M0 230Q150 130 300 215T640 170V360H0z" fill="#6f8fb8"/><path d="M0 270Q190 200 360 262T640 232V360H0z" fill="#3b5f97"/><path d="M0 318Q240 262 640 306V360H0z" fill="#1f3f8c"/></svg>
+          <ol><li><b>1</b> Informations<span>★</span></li><li class="on"><b>2</b> Nature et voyages<span>★</span></li><li><b>3</b> Sport</li><li><b>4</b> Jeunesse</li><li><b>5</b> Chaîne de l’hôtel</li></ol>
+        </div>
+      </div>
+    </article>
+
+    <article class="rang inverse">
+      <div class="texte">
+        <h3>Commander et réserver</h3>
+        <p>Le module Services présente les offres que l’hôtel choisit de publier : room service, soins de thalasso, taxi, loisirs. Le client voit la photo et le prix, compose son panier et valide.</p>
+        <ul>
+          <li>Heure souhaitée pour un taxi ou une activité, créneau pour un soin</li>
+          <li>La demande arrive dans la liste des commandes de l’hôtel</li>
+          <li>L’état de la commande défile en bas de l’accueil</li>
+        </ul>
+      </div>
+      <div class="cadre room" role="img" aria-label="Exemple d’écran de room service avec articles et panier">
+        <div aria-hidden="true">
+          <b class="t">Room service</b>
+          <div class="plats">
+            <div class="on"><svg viewBox="0 0 60 40"><ellipse cx="30" cy="27" rx="25" ry="9" fill="#fff"/><path d="M12 25q18-24 36 0z" fill="#7fae5a"/><circle cx="24" cy="20" r="3.5" fill="#e4553a"/><circle cx="35" cy="19" r="3.5" fill="#e4553a"/></svg><span>Salade du jardin</span><b>9 €</b></div>
+            <div><svg viewBox="0 0 60 40"><path d="M8 20h44q-3 15-22 15T8 20z" fill="#fff"/><ellipse cx="30" cy="20" rx="22" ry="5" fill="#e98a3c"/></svg><span>Soupe du jour</span><b>7 €</b></div>
+            <div><svg viewBox="0 0 60 40"><path d="M20 4h20l-3 32H23z" fill="#dff1f8"/><path d="M21.5 14h17l-2 21h-13z" fill="#f4a63a"/></svg><span>Jus d’orange</span><b>4 €</b></div>
+            <div><svg viewBox="0 0 60 40"><path d="M10 32V18l38-9v23z" fill="#f5d9a8"/><path d="M10 24l38-6v5l-38 5z" fill="#c25b3c"/></svg><span>Dessert du chef</span><b>6 €</b></div>
+          </div>
+          <div class="panier"><b>Panier</b><span>1 × Salade du jardin</span><span>2 × Jus d’orange</span><b class="total">Total 17 €</b></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="rang">
+      <div class="texte">
+        <h3>Envoyer ses photos et ses vidéos</h3>
+        <p>Sur le même Wi-Fi, la TV apparaît sous le nom de la chambre dans les applications compatibles DLNA. Autre possibilité : scanner le QR code affiché à l’écran et coller le lien d’une vidéo ou d’une photo.</p>
+        <ul>
+          <li>Sans passer par le QR code, la TV demande l’accord du client avant de diffuser</li>
+          <li>L’hôtel peut exiger un mot de passe</li>
+          <li>Lecture en plein écran ou dans une fenêtre</li>
+        </ul>
+      </div>
+      <div class="cadre cast" role="img" aria-label="Exemple de demande d’autorisation avant une diffusion">
+        <div aria-hidden="true"><div class="popup"><b>Diffuser sur cette TV ?</b><span>Un appareil veut diffuser une vidéo sur cette TV : Chambre 204</span><p><i class="on">Refuser</i><i>Accepter</i></p></div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="bande peche" id="touches">
+  <div class="large">
+    <h2>Une touche en chambre, une information à l’étage</h2>
+    <p class="chapo">Quatre touches de l’écran d’accueil préviennent le personnel. Appuyez sur l’une d’elles pour voir ce que reçoit l’équipe.</p>
+    <div class="circuit">
+      <div class="telecommande" role="group" aria-label="Touches de service de la chambre 204">
+        <button type="button" class="f1" data-f="1"><b>F1</b><span>Ne pas déranger</span></button>
+        <button type="button" class="f2" data-f="2"><b>F2</b><span>Ménage chambre</span></button>
+        <button type="button" class="f3" data-f="3"><b>F3</b><span>Annuler</span></button>
+        <button type="button" class="f4" data-f="4"><b>F4</b><span>Chambre prête</span></button>
+      </div>
+      <svg class="fleche" viewBox="0 0 90 40" aria-hidden="true"><path d="M4 20h76M64 6l16 14-16 14" fill="none" stroke="#14224d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="etage">
+        <p class="titre-app">Ménage <small>application du personnel</small></p>
+        <ul>
+          <li><i class="p gris"></i><b>Chambre 203</b><span>Aucune demande</span></li>
+          <li class="vif"><i class="p vert" id="pastille"></i><b>Chambre 204</b><span id="etat" aria-live="polite">Ménage demandé</span></li>
+          <li><i class="p bleu"></i><b>Chambre 205</b><span>Chambre prête</span></li>
+          <li><i class="p rouge"></i><b>Chambre 206</b><span>Ne pas déranger</span></li>
+        </ul>
+        <p class="petit">La liste du téléphone s’actualise toutes les 20 secondes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bande" id="hotel">
+  <div class="large">
+    <h2>Côté hôtel, chacun gère sa partie</h2>
+    <p class="chapo">L’administration s’ouvre dans un navigateur. Une application Android pour téléphone reprend les principaux modules pour le personnel qui se déplace. Chaque compte ne voit que les modules que vous lui accordez, en lecture seule ou avec modification.</p>
+    <dl class="metiers">
+      <div><dt>Réception</dt><dd>Envoyer un message, une photo ou une vidéo à une chambre, à plusieurs ou à toutes, tout de suite ou à une date choisie. Suivre les commandes.</dd></div>
+      <div><dt>Étages</dt><dd>Voir les demandes de ménage, les chambres prêtes et celles à ne pas déranger.</dd></div>
+      <div><dt>Technique</dt><dd>Traiter les réclamations et les pannes par chambre, lancer la recherche des chaînes, suivre les licences des téléviseurs.</dd></div>
+      <div><dt>Marketing</dt><dd>Publier les publicités et promotions de l’hôtel sur l’accueil ou dans un coin de l’écran.</dd></div>
+      <div><dt>Direction</dt><dd>Poser ses questions de satisfaction, choisir quand l’enquête s’affiche, lire les réponses, attribuer les droits.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="bande bleu" id="couleurs">
+  <div class="large couleurs">
+    <div class="texte">
+      <h2>Aux couleurs de votre hôtel</h2>
+      <p>Votre nom et votre logo s’affichent sur les téléviseurs et dans l’application du téléphone. Ils se règlent une fois, dans l’administration. L’application prend aussi la couleur de fond que vous choisissez, et l’accueil de la TV reçoit son propre fond d’écran.</p>
+      <div class="teintes" role="group" aria-label="Essayer une couleur de fond" hidden>
+        <button type="button" style="--c:#a8d8f0" data-c="#a8d8f0" data-e="#14224d" aria-pressed="true">Bleu ciel</button>
+        <button type="button" style="--c:#f3e3cc" data-c="#f3e3cc" data-e="#14224d" aria-pressed="false">Sable</button>
+        <button type="button" style="--c:#7a2438" data-c="#7a2438" data-e="#ffffff" aria-pressed="false">Grenat</button>
+        <button type="button" style="--c:#101114" data-c="#101114" data-e="#ffffff" aria-pressed="false">Nuit</button>
+      </div>
+      <h3>La TV de l’hôtel sur le téléphone</h3>
+      <p>Avec « TV en direct », l’application affiche les chaînes de l’hôtel sur l’écran du téléphone. Condition : le téléphone doit être connecté au réseau de l’hôtel qui diffuse les chaînes.</p>
+    </div>
+    <div class="appareils">
+      <div class="tel" id="tel" role="img" aria-label="Exemple de l’application du téléphone avec le nom et le logo de l’hôtel et ses modules">
+        <div aria-hidden="true">
+          <p class="tete"><svg><use href="#i-logo"/></svg> Votre hôtel</p>
+          <p>Hôtel et chambres</p>
+          <div class="tuiles"><span><svg><use href="#i-menage"/></svg>Ménage</span><span><svg><use href="#i-liste"/></svg>Commandes</span><span><svg><use href="#i-cle"/></svg>Réclamations</span></div>
+          <p>Télévision et loisirs</p>
+          <div class="tuiles"><span class="fort"><svg><use href="#i-tv"/></svg>TV en direct</span><span><svg><use href="#i-film"/></svg>Films</span><span><svg><use href="#i-radio"/></svg>Radios</span></div>
+          <p>Communication</p>
+          <div class="tuiles"><span><svg><use href="#i-cloche"/></svg>Messages</span><span><svg><use href="#i-pub"/></svg>Publicité</span><span><svg><use href="#i-note"/></svg>Sono</span></div>
+        </div>
+      </div>
+      <div class="tel couche" role="img" aria-label="Exemple de chaîne regardée sur le téléphone, tenu à l’horizontale">
+        <svg viewBox="0 0 640 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="640" height="330" fill="url(#ciel)"/><circle cx="450" cy="140" r="32" fill="#fff0dc"/><path d="M0 220Q150 120 300 205T640 160V330H0z" fill="#6f8fb8"/><path d="M0 262Q190 190 360 252T640 222V330H0z" fill="#3b5f97"/><path d="M0 300Q240 250 640 290V330H0z" fill="#14224d"/></svg>
+        <span aria-hidden="true"><b>2</b> Nature et voyages</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bande" id="communs">
+  <div class="large communs">
+    <h2>Le même boîtier sert aussi hors des chambres</h2>
+    <div>
+      <h3>Musique d’ambiance</h3>
+      <p>Au restaurant, au spa ou dans le hall, un boîtier en mode sono joue vos listes de musique. Volume, pause et choix de la liste se commandent à distance.</p>
+    </div>
+    <div>
+      <h3>Affichage dynamique</h3>
+      <p>Un écran d’accueil ou de boutique passe vos images et vidéos en boucle, selon les dates, les jours et les heures que vous fixez.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bande" id="videos">
+  <div class="large">
+    <h2>Voir HybridTV en vidéo</h2>
+    <video controls preload="none" playsinline poster="video/HybridTV_presentation.jpg" src="video/HybridTV_presentation.mp4" aria-label="Présentation complète de HybridTV"></video>
+    <p class="chapo">Le film complet dure moins de deux minutes, sans le son. Chaque fonction a aussi sa vidéo courte.</p>
+    <ul class="videos">
+      <li><video controls preload="none" playsinline poster="video/01_accueil.jpg" src="video/01_accueil.mp4" aria-label="L’accueil en plusieurs langues"></video><span>L’accueil en plusieurs langues</span></li>
+      <li><video controls preload="none" playsinline poster="video/02_chaines_tv.jpg" src="video/02_chaines_tv.mp4" aria-label="Les chaînes TV"></video><span>Les chaînes TV</span></li>
+      <li><video controls preload="none" playsinline poster="video/03_films_series.jpg" src="video/03_films_series.mp4" aria-label="Films et séries"></video><span>Films et séries</span></li>
+      <li><video controls preload="none" playsinline poster="video/04_radio_musique.jpg" src="video/04_radio_musique.mp4" aria-label="Radio et musique"></video><span>Radio et musique</span></li>
+      <li><video controls preload="none" playsinline poster="video/05_services.jpg" src="video/05_services.mp4" aria-label="Room service et services"></video><span>Room service et services</span></li>
+      <li><video controls preload="none" playsinline poster="video/06_photos_sur_tv.jpg" src="video/06_photos_sur_tv.mp4" aria-label="Ses photos sur la TV"></video><span>Ses photos sur la TV</span></li>
+      <li><video controls preload="none" playsinline poster="video/07_menage_F1_F4.jpg" src="video/07_menage_F1_F4.mp4" aria-label="Le ménage, touches F1 à F4"></video><span>Le ménage, touches F1 à F4</span></li>
+      <li><video controls preload="none" playsinline poster="video/08_messages.jpg" src="video/08_messages.mp4" aria-label="Les messages"></video><span>Les messages</span></li>
+      <li><video controls preload="none" playsinline poster="video/09_publicite.jpg" src="video/09_publicite.mp4" aria-label="La publicité"></video><span>La publicité</span></li>
+      <li><video controls preload="none" playsinline poster="video/10_enquete.jpg" src="video/10_enquete.mp4" aria-label="L’enquête de satisfaction"></video><span>L’enquête de satisfaction</span></li>
+      <li><video controls preload="none" playsinline poster="video/11_sono_affichage.jpg" src="video/11_sono_affichage.mp4" aria-label="Sono et affichage"></video><span>Sono et affichage</span></li>
+      <li><video controls preload="none" playsinline poster="video/12_application_personnel.jpg" src="video/12_application_personnel.mp4" aria-label="L’application du personnel"></video><span>L’application du personnel</span></li>
+      <li><video controls preload="none" playsinline poster="video/13_application_client.jpg" src="video/13_application_client.mp4" aria-label="L’application du client"></video><span>L’application du client</span></li>
+      <li><video controls preload="none" playsinline poster="video/14_installation.jpg" src="video/14_installation.mp4" aria-label="L’installation"></video><span>L’installation</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="bande gris" id="installation">
+  <div class="large">
+    <h2>L’installation part de vos câbles existants</h2>
+    <p class="chapo">HybridTV accepte deux arrivées de télévision, seules ou ensemble. C’est ce qui permet d’équiper une aile câblée en réseau et une autre restée en coaxial avec la même interface.</p>
+    <div class="schema">
+      <div class="arrivees">
+        <div class="ip"><b>Réseau de l’hôtel</b><span>Chaînes en IP multicast</span></div>
+        <div class="coax"><b>Prise d’antenne</b><span>Chaînes par câble coaxial, reçues par le tuner du téléviseur</span></div>
+        <div class="srv"><b>Serveur de l’hôtel</b><span>Films, musique, services, réglages</span></div>
+      </div>
+      <div class="cables" aria-hidden="true"><i class="ip"></i><i class="coax"></i><i class="srv"></i></div>
+      <div class="sortie"><svg aria-hidden="true"><use href="#i-tv"/></svg><b>Téléviseur de la chambre</b><span>Une seule liste de chaînes, un seul accueil</span></div>
+    </div>
+    <ol class="etapes">
+      <li><h3>Relever l’existant</h3><p>Modèles de téléviseurs, réseau, arrivée d’antenne, chaînes et contenus dont l’hôtel détient les droits.</p></li>
+      <li><h3>Préparer le serveur</h3><p>Chambres, chaînes, services, langues, nom, logo et fond d’écran sont saisis dans l’administration.</p></li>
+      <li><h3>Activer les écrans</h3><p>Chaque téléviseur ou boîtier reçoit l’application et sa licence, en ligne ou par fichier si le site n’a pas Internet.</p></li>
+      <li><h3>Classer les chaînes</h3><p>Le téléviseur recherche les chaînes de l’antenne. Vous les numérotez, les classez, puis les publiez.</p></li>
+    </ol>
+    <div class="savoir">
+      <div>
+        <h3>Matériel nécessaire</h3>
+        <ul>
+          <li>Téléviseurs ou boîtiers Android TV ou Google TV, sous Android 9 ou plus récent</li>
+          <li>Un téléviseur avec tuner pour les chaînes par coaxial</li>
+          <li>Un réseau qui laisse passer le multicast pour les chaînes IP</li>
+          <li>Un serveur web PHP et MySQL pour l’hôtel</li>
+        </ul>
+      </div>
+      <div>
+        <h3>À savoir avant de choisir</h3>
+        <ul>
+          <li>L’application ne reproduit pas l’écran entier du téléphone sur la TV : elle reçoit des photos, des vidéos et des liens.</li>
+          <li>Elle ne donne accès à aucun abonnement de streaming.</li>
+          <li>Pour diffuser, le téléphone et la TV doivent être sur le même réseau.</li>
+          <li>L’interface existe en français, anglais, italien, allemand, espagnol et russe, au choix pour chaque chambre. L’arabe est partiel : l’hôtel peut compléter les textes dans l’administration.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bande peche" id="demo">
+  <div class="large demo">
+    <div>
+      <h2>Demandez une démonstration</h2>
+      <p>Indiquez-nous ces quatre points, ils suffisent pour préparer l’échange :</p>
+      <ul>
+        <li>le nombre de chambres et d’espaces communs</li>
+        <li>la marque et l’âge des téléviseurs</li>
+        <li>l’arrivée de la télévision : réseau, antenne ou les deux</li>
+        <li>les services que vous voulez proposer à l’écran</li>
+      </ul>
+    </div>
+    <!-- ========================================================
+         COORDONNÉES À COMPLÉTER (seul endroit à modifier)
+         Remplacer chaque « à compléter ». Exemples de liens :
+         <a href="mailto:ADRESSE?subject=Demande%20de%20démonstration%20HybridTV">ADRESSE</a>
+         <a href="tel:+000000000">NUMÉRO</a>
+         ======================================================== -->
+    <address class="carte" id="contact">
+      <b>W2D CONSULTING</b>
+      <dl>
+        <div><dt>E-mail</dt><dd><mark>à compléter</mark></dd></div>
+        <div><dt>Téléphone</dt><dd><mark>à compléter</mark></dd></div>
+        <div><dt>Adresse</dt><dd><mark>à compléter</mark></dd></div>
+        <div><dt>Mentions légales</dt><dd><mark>à compléter</mark></dd></div>
+      </dl>
+    </address>
+    <!-- ================= FIN DES COORDONNÉES ================= -->
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="large">
+    <p><b>HybridTV</b>, une solution éditée par W2D CONSULTING.</p>
+    <p>L’hôtel ne diffuse que des chaînes et des contenus dont il détient les droits.</p>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>
